@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImgMeta.Core", "ImgMeta.Core\ImgMeta.Core.csproj", "{CAF39262-493C-45DE-B9A8-04DD377A1456}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImgMeta", "ImgMeta\ImgMeta.csproj", "{33FF870B-4B41-4E87-A1A1-953A8A0AD65F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImgMeta.Tests", "ImgMeta.Tests\ImgMeta.Tests.csproj", "{E9458B70-7370-4ADF-9682-69B9F86E836E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAF39262-493C-45DE-B9A8-04DD377A1456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAF39262-493C-45DE-B9A8-04DD377A1456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAF39262-493C-45DE-B9A8-04DD377A1456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAF39262-493C-45DE-B9A8-04DD377A1456}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33FF870B-4B41-4E87-A1A1-953A8A0AD65F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33FF870B-4B41-4E87-A1A1-953A8A0AD65F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33FF870B-4B41-4E87-A1A1-953A8A0AD65F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33FF870B-4B41-4E87-A1A1-953A8A0AD65F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9458B70-7370-4ADF-9682-69B9F86E836E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9458B70-7370-4ADF-9682-69B9F86E836E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9458B70-7370-4ADF-9682-69B9F86E836E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9458B70-7370-4ADF-9682-69B9F86E836E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
